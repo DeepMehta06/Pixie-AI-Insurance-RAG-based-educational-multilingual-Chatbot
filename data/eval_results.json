@@ -1,0 +1,99 @@
+{
+  "precision": {
+    "k_values": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "bm25_only": [
+      0.45,
+      0.26,
+      0.1867,
+      0.1425,
+      0.116
+    ],
+    "dense_only": [
+      0.5,
+      0.275,
+      0.1867,
+      0.14,
+      0.116
+    ],
+    "hybrid_rrf": [
+      0.5,
+      0.27,
+      0.19,
+      0.145,
+      0.116
+    ],
+    "hybrid_rerank": [
+      0.57,
+      0.29,
+      0.1933,
+      0.145,
+      0.116
+    ],
+    "n_queries": 20
+  },
+  "latency": {
+    "query_understanding_ms": 34707.2,
+    "retrieval_ms": 1503.4,
+    "reranking_ms": 1417.7,
+    "generation_ms": 0.0,
+    "n_queries": 18
+  },
+  "contamination": {
+    "without_grounding_pct": 0.0,
+    "with_grounding_pct": 0.0,
+    "n_queries": 7
+  },
+  "self_eval": {
+    "dimensions": [
+      "completeness",
+      "citation_density",
+      "specificity",
+      "coherence",
+      "entity_consistency",
+      "regulatory_accuracy",
+      "consumer_safety"
+    ],
+    "round0_fail_pct": [
+      0.0,
+      0.0,
+      100.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "round1_fail_pct": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "round2_fail_pct": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "n_queries": 2
+  },
+  "meta": {
+    "timestamp": "2026-05-04T20:18:55.313267",
+    "n_queries": 20,
+    "bm25_size": 33,
+    "dense_size": 33,
+    "insurance_mode": true,
+    "note": "Oracle relevance = cross-encoder final_score > ORACLE_THRESHOLD"
+  }
+}
